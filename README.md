@@ -24,7 +24,7 @@ dig_df <- data.frame(DIG)
 dig_df
 ```
 
-# Logical Analysis #
+# Shiny Tab #
 ```{r}
 DATA <- fluidPage(
   selectInput(
@@ -89,4 +89,8 @@ ANALYSIS <- function(input, output, session) {
 })
 }
 shinyApp(DATA, ANALYSIS)
+```
+# Shiny graphs #
+```{r}
+
 ```
